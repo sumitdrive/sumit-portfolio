@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
 </head>
-</body>
+<body>
 
 <header class="hero">
   <div class="container">
@@ -43,7 +43,15 @@
       <div class="section-content">
         <h2>Hello,<br> I'm <span>Sumit Kumar.</span></h2>
         <h6>A passionate <strong>Full Stack Developer</strong>.</h6>
-        <a href="https://www.linkedin.com/in/sumitkumar32" class="btn" target="_blank">Connect</a>
+        <div class="hero-actions">
+          <a href="https://www.linkedin.com/in/sumitkumar32" class="btn btn-primary" target="_blank"><i class="fab fa-linkedin"></i>Connect</a>
+          <a href="assets/doc/Sumit Kumar_CV.pdf" class="btn btn-secondary" target="_blank">Download Resume</a>
+        </div>
+        <div class="hero-highlights">
+          <div class="highlight"><strong>Fresher</strong><span>Seeking jobs</span></div>
+          <div class="highlight"><strong>2-3</strong><span>Projects done</span></div>
+          <div class="highlight"><strong>MERN</strong><span>Tech stack</span></div>
+        </div>
       </div>
 
       <div class="section-image">
@@ -77,7 +85,6 @@
       <a href="assets/doc/Sumit Kumar_CV.pdf" class="btn" target="_blank">Download Resume</a>
     </div>
   </div>
-  </div>
 </section>
 <section id="skills" class="section bg-light">
   <div class="container">
@@ -96,11 +103,7 @@
       <!-- Backend -->
       <div class="skill"><i class="fas fa-database"></i> MongoDB</div>
       <div class="skill"><i class="fas fa-server"></i> Express.js</div>
-      <div class="skill"><i class="fab fa-python"></i> Python</div>
-      <div class="skill"><i class="fab fa-php"></i> PHP</div>
-
-      <!-- Tools & DevOps -->
-      <div class="skill"><i class="fab fa-aws"></i> AWS</div>
+      <div class="skill"><i class="fab fa-java"></i> Java</div>
       
     </div>
   </div>
@@ -133,7 +136,7 @@
     <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:+916206516089">+91 6206516089</a></p>
     <p><i class="fab fa-linkedin"></i> LinkedIn: <a href="https://www.linkedin.com/in/sumitkumar32"
         target="_blank">Sumitkumar32</a></p>
-    <p><i class="fab fa-github"></i> GitHub: <a href="https://github.com/sumitdrive" target="_blank">sumitdrive</a>
+    <p><i class="fab fa-github"></i> GitHub: <a href="https://github.com/yourusername" target="_blank">Not Available</a>
     </p>
     <p><i class="fab fa-instagram"></i> Instagram: <a href="https://instagram.com/sumit_kumarofficial"
         target="_blank">sumit_kumarofficial</a></p>
@@ -146,9 +149,35 @@
   <div class="footer-content">
     <div class="footer-left">
       <p>Designed with <i class="fas fa-heart"></i> by Sumit Kumar</p>
-      <!-- <p>&copy; 2025 Sumit Kumar. All rights reserved.</p> -->
+      <p>&copy; 2025 Sumit Kumar. All rights reserved.</p>
     </div>
+  </div>
 </footer>
+
+<div class="chat-widget" id="chat-widget">
+  <button class="chat-toggle" id="chat-toggle">
+    <i class="fas fa-comments"></i>
+    <span>Chat Support</span>
+  </button>
+  <div class="chat-window" id="chat-window">
+    <div class="chat-header">
+      <div>
+        <h4>AI Support</h4>
+        <p>Ask me about my work, skills, or projects.</p>
+      </div>
+      <button class="chat-close" id="chat-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chat-body" id="chat-body">
+      <div class="chat-message bot">
+        <div class="message-text">Hi! I’m your virtual portfolio assistant. How can I help you today?</div>
+      </div>
+    </div>
+    <form class="chat-form" id="chat-form">
+      <input type="text" id="chat-input" placeholder="Type your question..." autocomplete="off" required />
+      <button type="submit"><i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+</div>
 <script src="script.js"></script>
 </body>
 </html>
