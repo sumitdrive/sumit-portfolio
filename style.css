@@ -71,7 +71,7 @@ a {
   list-style: none;
   display: flex;
   gap: 1.5rem;
-  margin-right: 4rem;
+  margin-right: 6rem;
 }
 
 .nav-links a {
@@ -140,6 +140,144 @@ a {
   transform: translateY(-7px) rotate(-45deg);
 }
 
+.theme-toggle {
+  position: absolute;
+  top: 50%;
+  right: 1.25rem;
+  transform: translateY(-50%);
+  width: 70px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fbff;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  cursor: pointer;
+  z-index: 1200;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.theme-toggle i {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle .fa-sun {
+  color: #ffcc66;
+}
+
+.theme-toggle .fa-moon {
+  color: #aebcff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.light-theme {
+  color: #172033;
+  background: radial-gradient(circle at top left, rgba(0, 212, 255, 0.16), transparent 25%),
+              radial-gradient(circle at bottom right, rgba(118, 99, 255, 0.12), transparent 18%),
+              #f4f7fb;
+}
+
+.light-theme .navbar,
+.light-theme #home.section,
+.light-theme #skills.section,
+.light-theme #projects.section,
+.light-theme #contact.section {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(23, 32, 51, 0.1);
+  box-shadow: 0 18px 50px rgba(43, 61, 94, 0.12);
+  color: #172033;
+}
+
+.light-theme .nav-links li a,
+.light-theme .hamburger span,
+.light-theme #skills h2,
+.light-theme #projects h2,
+.light-theme #contact h2,
+.light-theme .section-about h2,
+.light-theme .section-content h6,
+.light-theme .section-about p,
+.light-theme #contact p,
+.light-theme .project-card,
+.light-theme .skill,
+.light-theme .highlight,
+.light-theme .highlight span {
+  color: #172033;
+}
+
+.light-theme .theme-toggle {
+  background: #edf3fb;
+  border-color: rgba(23, 32, 51, 0.12);
+  color: #172033;
+}
+
+.light-theme .theme-toggle .fa-sun {
+  background: #ffffff;
+  color: #f59e0b;
+  box-shadow: 0 3px 10px rgba(43, 61, 94, 0.14);
+}
+
+.light-theme .theme-toggle .fa-moon {
+  background: transparent;
+  color: #64748b;
+}
+
+.light-theme .nav-links {
+  background: transparent;
+  border: 0;
+}
+
+.light-theme .nav-links li,
+.light-theme .nav-links li a {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.light-theme .section-about,
+.light-theme .skill,
+.light-theme .project-card,
+.light-theme .highlight,
+.light-theme .btn-secondary {
+  background: rgba(238, 244, 252, 0.95);
+  border-color: rgba(23, 32, 51, 0.1);
+  color: #172033;
+}
+
+.light-theme .section-about strong,
+.light-theme .project-card h3,
+.light-theme .highlight strong,
+.light-theme .skill {
+  color: #172033;
+}
+
+.light-theme .chat-window,
+.light-theme .message-text,
+.light-theme .chat-form input {
+  background: rgba(255, 255, 255, 0.98);
+  color: #172033;
+  border-color: rgba(23, 32, 51, 0.1);
+}
+
+.light-theme .chat-header h4,
+.light-theme .chat-header p,
+.light-theme .chat-close,
+.light-theme .chat-message.bot .message-text {
+  color: #172033;
+}
+
+.light-theme .site-footer {
+  color: #52617a;
+}
+
 @media (max-width: 768px) {
   .logo img {
     margin: 3rem;
@@ -177,6 +315,11 @@ a {
     display: flex;
     opacity: 1;
     transform: translateY(0);
+  }
+
+  .light-theme .nav-links {
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid rgba(23, 32, 51, 0.1);
   }
 
   .nav-links li {

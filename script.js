@@ -1,5 +1,27 @@
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Theme toggle
+  const themeToggle = document.getElementById("theme-toggle");
+  const savedTheme = localStorage.getItem("portfolio-theme");
+  const initialTheme = savedTheme || "dark";
+
+  document.body.classList.toggle("light-theme", initialTheme === "light");
+  if (themeToggle) {
+    themeToggle.setAttribute("aria-label", initialTheme === "light"
+      ? "Switch to dark mode"
+      : "Switch to light mode");
+  }
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      const isLight = document.body.classList.toggle("light-theme");
+      localStorage.setItem("portfolio-theme", isLight ? "light" : "dark");
+      themeToggle.setAttribute("aria-label", isLight
+        ? "Switch to dark mode"
+        : "Switch to light mode");
+    });
+  }
+
   // Navbar active link on scroll
   const sections = document.querySelectorAll("section[id]");
   const navLinks = document.querySelectorAll(".nav-links a");
