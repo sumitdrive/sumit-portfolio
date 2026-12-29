@@ -196,6 +196,18 @@ a {
   color: #172033;
 }
 
+.light-theme .logo a {
+  display: inline-flex;
+  padding: 0.15rem 0.65rem;
+  border-radius: 12px;
+  background: rgba(10, 16, 44, 0.82);
+  backdrop-filter: blur(14px);
+}
+
+.light-theme .logo img {
+  margin-left: 0;
+}
+
 .light-theme .nav-links li a,
 .light-theme .hamburger span,
 .light-theme #skills h2,
@@ -279,28 +291,39 @@ a {
 }
 
 @media (max-width: 768px) {
-  .logo img {
-    margin: 3rem;
-    display: block;
-    height: 5.5rem;
-    width: 13rem;
+  .navbar {
+    width: calc(100% - 1.5rem);
+    padding: 0.65rem 0.8rem;
   }
+
+  .logo img {
+    width: clamp(7.5rem, 34vw, 10.5rem);
+    height: auto;
+    margin: 0;
+  }
+
   .hamburger {
     display: flex;
     position: absolute;
     z-index: 1200;
-    margin: auto;
-    left: 2.5rem;
+    right: 5.25rem;
+    left: auto;
+  }
+
+  .theme-toggle {
+    right: 0.75rem;
+    width: 60px;
+    height: 34px;
   }
 
   .nav-links {
     position: absolute;
-    top: 5.5rem;
+    top: calc(100% + 0.55rem);
     background: rgba(10, 16, 44, 0.96);
     flex-direction: column;
-    width: calc(100% - 2rem);
-    left: 1rem;
-    right: 1rem;
+    width: 100%;
+    left: 0;
+    right: 0;
     margin: 0;
     justify-content: center;
     padding: 1rem 0.75rem;
@@ -309,6 +332,7 @@ a {
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
     gap: 0.75rem;
     border-radius: 22px;
+    backdrop-filter: blur(18px);
   }
 
   .nav-links.active {
@@ -336,17 +360,13 @@ a {
 
 @media (max-width: 400px) {
   .logo img {
-    width: 16rem;
-    height: 4.4rem;
-    margin-right: auto;
-    margin-left: auto;
-    display: block;
+    width: clamp(7rem, 32vw, 8rem);
   }
 
   .hamburger {
     width: 2rem;
     height: 2rem;
-    left: 2.5rem;
+    right: 4.85rem;
   }
 
   .nav-links {
@@ -616,6 +636,30 @@ a {
     text-align: center;
   }
 
+  .section-content {
+    min-width: 0;
+  }
+
+  .section-content h2 {
+    font-size: clamp(2.15rem, 8vw, 3.2rem);
+    line-height: 1.1;
+  }
+
+  .section-content h6 {
+    font-size: clamp(0.95rem, 3.2vw, 1.1rem);
+  }
+
+  .section-about h2,
+  #skills h2,
+  #projects h2,
+  #contact h2 {
+    font-size: clamp(1.7rem, 6vw, 2rem);
+  }
+
+  .project-card h3 {
+    font-size: clamp(1.15rem, 4vw, 1.35rem);
+  }
+
   .section-content,
   .section-image {
     width: 100%;
@@ -624,6 +668,19 @@ a {
   .section-content .btn,
   .section-about .btn {
     margin: 15px auto 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-content h2 {
+    font-size: clamp(1.9rem, 8vw, 2.4rem);
+  }
+
+  .section-about h2,
+  #skills h2,
+  #projects h2,
+  #contact h2 {
+    font-size: clamp(1.55rem, 6.5vw, 1.8rem);
   }
 }
 
